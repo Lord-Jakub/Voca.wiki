@@ -26,7 +26,7 @@ func main() {
 }
 ```
 
-**Example 2 - _Moving the image with arrows_**
+## Example 2 - _Moving the image with arrows_
 ```go
 func main() {
     graphics.Init(800,800,"Ahoj")
