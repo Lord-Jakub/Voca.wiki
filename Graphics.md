@@ -12,7 +12,7 @@ In the while loop, run one of the drawing functions and put `graphics.Update()` 
 * graphics.Update() - refreshes the gui.
 * graphics.Close() - closes the window.
 
-### **Examples**
+## Examples
 **Example 1 - _GUI hello world_**
 ```go
 func main() {
@@ -26,7 +26,7 @@ func main() {
 }
 ```
 
-## Example 2 - _Moving the image with arrows_
+**Example 2 - _Moving the image with arrows_**
 ```go
 func main() {
     graphics.Init(800,800,"Ahoj")
