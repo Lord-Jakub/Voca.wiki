@@ -11,6 +11,7 @@ In the while loop, run one of the drawing functions and put `graphics.Update()` 
 * `graphics.SetFPS(n)` - changes the fps to n.
 * `graphics.Update()` - refreshes the gui.
 * `graphics.Close()` - closes the window.
+* `graphics.DrawImage(x, y, "path/to/image.png")`  - Draw image from _path/to/image.png_ on _x,y_ coords.
 
 ## Examples
 **Example 1 - _GUI hello world_**
