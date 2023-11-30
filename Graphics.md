@@ -3,14 +3,14 @@ The GUI is initialized using `graphics.Init(width, height, window name)`
 ## Drawing
 In the while loop, run one of the drawing functions and put `graphics.Update()` at the end of the loop.
 ## Functions and variables
-* isRunning() - checks if the window has not been closed.
-* graphics.KeyLeft() - checks if the left arrow was pressed.
-* graphics.KeyRight() - checks if the right arrow was pressed.
-* graphics.KeyUp() - checks whether the top arrow has been pressed.
-* graphics.KeyDown() - checks if the down arrow was pressed.
-* graphics.SetFPS(n) - changes the fps to n.
-* graphics.Update() - refreshes the gui.
-* graphics.Close() - closes the window.
+* `isRunning()` - checks if the window has not been closed.
+* `graphics.KeyLeft()` - checks if the left arrow was pressed.
+* `graphics.KeyRight()` - checks if the right arrow was pressed.
+* `graphics.KeyUp()` - checks whether the top arrow has been pressed.
+* `graphics.KeyDown()` - checks if the down arrow was pressed.
+* `graphics.SetFPS(n)` - changes the fps to n.
+* `graphics.Update()` - refreshes the gui.
+* `graphics.Close()` - closes the window.
 
 ## Examples
 **Example 1 - _GUI hello world_**
